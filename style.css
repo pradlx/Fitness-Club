@@ -7,7 +7,16 @@
 
 /* Configurações do body */
 body {
-    background-color: red;
+    min-height: 100vh;
+    padding: 50px;
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url('fundo2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
 }
 /* Configurações do header */
 header {
