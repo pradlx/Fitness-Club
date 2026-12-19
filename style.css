@@ -12,7 +12,7 @@ body {
     color: white;
     font-family: 'Poppins', sans-serif;
 
-    background-image: url('../assets/images/fundo2.png');
+    background-image: url('..fundo2.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
