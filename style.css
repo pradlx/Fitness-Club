@@ -7,6 +7,7 @@
 
 /* Configurações do body */
 body {
+    min-height: 100vh;
     padding: 50px;
 
     color: white;
@@ -17,7 +18,6 @@ body {
     background-size: cover;
     background-position: center;
 }
-
 /* Configurações do header */
 header {
     display: flex;
